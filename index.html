@@ -156,7 +156,56 @@
             margin-bottom: 25px;
         }
 
+        .support-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+            margin: 25px 0;
+        }
+
+        .support-item {
+            background: var(--background);
+            border: 1px solid var(--border);
+            border-radius: 14px;
+            padding: 22px 18px;
+            text-align: center;
+        }
+
+        .support-item h3 {
+            font-size: 1rem;
+            color: var(--text);
+            margin: 10px 0 8px;
+        }
+
+        .support-item p {
+            font-size: .9rem;
+            color: var(--text-light);
+        }
+
+        .support-icon {
+            font-size: 1.8rem;
+        }
+
+        .support-button {
+            display: inline-block;
+            background: var(--primary);
+            color: white !important;
+            font-weight: 600;
+            padding: 14px 28px;
+            border-radius: 999px;
+            text-decoration: none !important;
+            transition: .25s;
+        }
+
+        .support-button:hover {
+            background: var(--primary-dark);
+        }
+
         @media(max-width:700px) {
+
+            .support-grid {
+                grid-template-columns: 1fr;
+            }
 
             header {
                 padding: 60px 20px;
@@ -200,7 +249,7 @@
 
             <p>
                 Nosso objetivo é oferecer uma experiência simples, rápida e segura, respeitando totalmente a privacidade
-                dos nossos usuários.
+                dos nossos usuários. O aplicativo é livre e não possui restrição de idade.
             </p>
 
         </div>
@@ -226,6 +275,31 @@
 
             <div class="notice">
                 Todas as informações utilizadas pelo aplicativo permanecem sob o controle do próprio usuário.
+            </div>
+
+        </div>
+
+        <div class="card">
+
+            <h2>Armazenamento de Dados</h2>
+
+            <p>
+                O PartyBox não envia, não transmite e não consome dados de servidores externos. Todo o conteúdo criado
+                pelo usuário, como eventos, convidados e informações de organização, é <strong>armazenado localmente</strong>
+                no próprio dispositivo, utilizando o SwiftData, framework nativo da Apple.
+            </p>
+
+            <ul>
+                <li>✅ Nenhum dado é enviado para a internet.</li>
+                <li>✅ As informações ficam salvas apenas no seu Mac.</li>
+                <li>✅ Não existem ações no aplicativo que exijam informações pessoais para funcionar.</li>
+                <li>✅ A segurança e a proteção dos dados armazenados são de responsabilidade do SwiftData e do
+                    próprio sistema operacional macOS.</li>
+            </ul>
+
+            <div class="notice">
+                Como tudo é guardado localmente, apagar o aplicativo também apaga os dados salvos, e o usuário
+                mantém total controle sobre suas informações.
             </div>
 
         </div>
@@ -278,6 +352,11 @@
             </details>
 
             <details>
+                <summary>Onde meus dados ficam guardados?</summary>
+                <p>Localmente no seu dispositivo, através do SwiftData, protegido pelo próprio macOS.</p>
+            </details>
+
+            <details>
                 <summary>Meus dados são compartilhados com outras empresas?</summary>
                 <p>Não. Nenhuma informação é compartilhada com terceiros.</p>
             </details>
@@ -293,12 +372,60 @@
             </details>
 
             <details>
+                <summary>O PartyBox tem restrição de idade?</summary>
+                <p>Não. O aplicativo é livre para todas as idades.</p>
+            </details>
+
+            <details>
                 <summary>Como posso entrar em contato com o suporte?</summary>
                 <p>
-                    Basta enviar um e-mail para:<br><br>
-                    <strong>romao.martins.filipi@gmail.com</strong>
+                    Basta enviar um e-mail para <strong>romao.martins.filipi@gmail.com</strong>. Respondemos o mais
+                    rápido possível, geralmente em até 48 horas úteis.
                 </p>
             </details>
+
+        </div>
+
+        <div class="card" id="suporte">
+
+            <h2>Suporte</h2>
+
+            <p>
+                Precisa de ajuda, quer relatar um problema ou tem uma sugestão para o PartyBox? Fale diretamente
+                com o desenvolvedor, sem burocracia.
+            </p>
+
+            <div class="support-grid">
+
+                <div class="support-item">
+                    <div class="support-icon">💬</div>
+                    <h3>Dúvidas gerais</h3>
+                    <p>Perguntas sobre como usar o aplicativo ou funcionalidades disponíveis.</p>
+                </div>
+
+                <div class="support-item">
+                    <div class="support-icon">🐞</div>
+                    <h3>Relatar um problema</h3>
+                    <p>Encontrou um bug ou algo não funcionou como esperado? Nos conte os detalhes.</p>
+                </div>
+
+                <div class="support-item">
+                    <div class="support-icon">💡</div>
+                    <h3>Sugestões</h3>
+                    <p>Ideias para novas funcionalidades são sempre bem-vindas.</p>
+                </div>
+
+            </div>
+
+            <a class="support-button"
+                href="mailto:romao.martins.filipi@gmail.com?subject=Suporte%20PartyBox">
+                📧 Enviar e-mail para o suporte
+            </a>
+
+            <div class="notice">
+                Tempo médio de resposta: até 48 horas úteis. Para agilizar o atendimento, descreva o problema com
+                o máximo de detalhes possível (o que aconteceu, o que era esperado e, se puder, uma captura de tela).
+            </div>
 
         </div>
 
